@@ -1,0 +1,57 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+
+# IDE folders
+.idea/
+.vscode/
+
+# Local environment variables
+.env
+.venv
+
+# SQLite database
+#db.sqlite3
+
+# Media files (optional)
+#media/
+
+# Django migrations (optional to ignore if you don’t want to track them yet)
+#**/migrations/__pycache__/
+#**/migrations/*.pyc
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# MacOS-specific
+.DS_Store
+
+# Windows-specific
+Thumbs.db
+ehthumbs.db
+
+# Optional: Python dependency/lock files
+Pipfile
+Pipfile.lock
+
+# Optional: if using pytest or test outputs
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Ignore any secret backups or dump files
+*.bak
+*.sql
+*.dump
+
+# Node / Vite
+node_modules/
+dist/
+build/

@@ -1,0 +1,11 @@
+Hi {{ name }},
+
+Welcome to AttendX! 🎓
+
+You're now registered to take part in our smart attendance system.
+
+Make sure to check your schedule and come to class on time.
+
+Cheers,
+
+The AttendX Team

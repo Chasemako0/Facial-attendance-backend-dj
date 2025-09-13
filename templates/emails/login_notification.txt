@@ -1,0 +1,11 @@
+Hi {{ name }},
+
+This is a login notification from AttendX.
+
+📅 Date/Time: {{ datetime }}
+🌐 IP Address: {{ ip }}
+
+If this wasn't you, please contact support immediately.
+
+attend79@gmail.com
+- AttendX Team
